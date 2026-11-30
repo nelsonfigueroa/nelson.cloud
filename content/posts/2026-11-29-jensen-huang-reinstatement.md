@@ -1,5 +1,6 @@
 +++
-title = "Jensen Huang Being Reinstated as CEO Is a Disgrace to the Tech Industry" 
+title = "Jensen Huang's Return Is a Disgrace to the Tech Industry" 
+aliases = ["/jensen-huang-being-reinstated-as-ceo-is-a-disgrace-to-the-tech-industry/"]
 summary = "Surely we can do better as an industry?"
 date = "2026-11-29"
 categories = ["Opinion", "AI"]
