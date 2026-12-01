@@ -39,44 +39,45 @@
 /* markdown blockquotes with `>` get the same styling as admonitiions */
 .post-content blockquote::before {
     content: "[\"]";
+    content: "[\"]" / "";
 }
 
 /* Note */
 .admonition-note { --adm: #0000aa; }
-.admonition-note .admonition-icon::before { content: "[*]"; }
+.admonition-note .admonition-icon::before { content: "[*]"; content: "[*]" / ""; }
 
 /* Info */
 .admonition-info { --adm: #00496e; }
-.admonition-info .admonition-icon::before { content: "[i]"; }
+.admonition-info .admonition-icon::before { content: "[i]"; content: "[i]" / ""; }
 
 /* Tip */
 .admonition-tip { --adm: #005400; }
-.admonition-tip .admonition-icon::before { content: "[>]"; }
+.admonition-tip .admonition-icon::before { content: "[>]"; content: "[>]" / ""; }
 
 /* Warning */
 .admonition-warning { --adm: #743a00; }
-.admonition-warning .admonition-icon::before { content: "[!]"; }
+.admonition-warning .admonition-icon::before { content: "[!]"; content: "[!]" / ""; }
 
 /* Danger */
 .admonition-danger { --adm: #990000; }
-.admonition-danger .admonition-icon::before { content: "[!!]"; }
+.admonition-danger .admonition-icon::before { content: "[!!]"; content: "[!!]" / ""; }
 
 /* Success */
 .admonition-success { --adm: #005400; }
-.admonition-success .admonition-icon::before { content: "[+]"; }
+.admonition-success .admonition-icon::before { content: "[+]"; content: "[+]" / ""; }
 
 /* Question */
 .admonition-question { --adm: #7a007a; }
-.admonition-question .admonition-icon::before { content: "[?]"; }
+.admonition-question .admonition-icon::before { content: "[?]"; content: "[?]" / ""; }
 
 /* Example */
 .admonition-example { --adm: #474747; }
-.admonition-example .admonition-icon::before { content: "[#]"; }
+.admonition-example .admonition-icon::before { content: "[#]"; content: "[#]" / ""; }
 
 /* Quote */
 .admonition-quote,
 .post-content blockquote { --adm: #474747; }
-.admonition-quote .admonition-icon::before { content: "[\"]"; }
+.admonition-quote .admonition-icon::before { content: "[\"]"; content: "[\"]" / ""; }
 
 /* Dark mode */
 .dark .admonition-note { --adm: #6c8cff; }

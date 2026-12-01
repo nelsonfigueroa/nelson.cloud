@@ -50,31 +50,37 @@
 .post-content h1::before {
     color: var(--secondary);
     content: '# ';
+    content: '# ' / "";
 }
 
 .post-content h2::before {
     color: var(--secondary);
     content: '## ';
+    content: '## ' / "";
 }
 
 .post-content h3::before {
     color: var(--secondary);
     content: '### ';
+    content: '### ' / "";
 }
 
 .post-content h4::before {
     color: var(--secondary);
     content: '#### ';
+    content: '#### ' / "";
 }
 
 .post-content h5::before {
     color: var(--secondary);
     content: '##### ';
+    content: '##### ' / "";
 }
 
 .post-content h6::before {
     color: var(--secondary);
     content: '###### ';
+    content: '###### ' / "";
 }
 
 .post-content h1 {
@@ -324,11 +330,13 @@
 
 .post-tags a::before {
     content: "[";
+    content: "[" / "";
     color: var(--tertiary);
 }
 
 .post-tags a::after {
     content: "]";
+    content: "]" / "";
     color: var(--tertiary);
 }
 

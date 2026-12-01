@@ -43,11 +43,13 @@
 
 .categories-chart a::before {
     content: "[";
+    content: "[" / "";
     color: var(--tertiary);
 }
 
 .categories-chart a::after {
     content: "]";
+    content: "]" / "";
     color: var(--tertiary);
 }
 

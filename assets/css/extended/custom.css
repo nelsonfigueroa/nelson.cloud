@@ -144,11 +144,13 @@ a:focus-visible {
 
 .random-post-button::before {
     content: "[";
+    content: "[" / "";
     color: var(--tertiary);
 }
 
 .random-post-button::after {
     content: "]";
+    content: "]" / "";
     color: var(--tertiary);
 }
 
@@ -241,11 +243,13 @@ a:focus-visible {
 
 .post-link::before {
     content: "[";
+    content: "[" / "";
     color: var(--tertiary);
 }
 
 .post-link::after {
     content: "]";
+    content: "]" / "";
     color: var(--tertiary);
 }
 
@@ -280,6 +284,7 @@ h2.page-header {
 .related-posts-header::after,
 .comments-header::after {
     content: "---";
+    content: "---" / "";
     display: block;
     font-weight: normal;
     line-height: 1.5rem;
@@ -291,6 +296,7 @@ h2.page-header {
 
 .reply-email a::before {
     content: "➜ ";
+    content: "➜ " / "";
 }
 
 /* related posts section */
@@ -311,11 +317,13 @@ h2.page-header {
 
 .related-posts a::before {
     content: "[";
+    content: "[" / "";
     color: var(--tertiary);
 }
 
 .related-posts a::after {
     content: "]";
+    content: "]" / "";
     color: var(--tertiary);
 }
 
@@ -335,12 +343,14 @@ h2.page-header {
 
 .toc details summary::before {
     content: "[+] ";
+    content: "[+] " / "";
     font-family: 'Commit Mono', monospace;
     color: var(--secondary);
 }
 
 .toc details[open] summary::before {
     content: "[-] ";
+    content: "[-] " / "";
 }
 
 .toc summary:focus-visible {
@@ -377,6 +387,7 @@ h2.page-header {
 
 .toc .inner li::before {
     content: "├── ";
+    content: "├── " / "";
     position: absolute;
     left: 0;
     top: 0;
@@ -388,6 +399,7 @@ h2.page-header {
 /* vertical line connecting even through indentations */
 .toc .inner li:not(:last-child)::after {
     content: "│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│";
+    content: "│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│\A│" / "";
     white-space: pre;
     position: absolute;
     left: 0;
@@ -402,6 +414,7 @@ h2.page-header {
 
 .toc .inner li:last-child::before {
     content: "└── ";
+    content: "└── " / "";
 }
 
 .toc .inner {
@@ -532,10 +545,12 @@ h2.page-header {
 
 .post-content > details > summary::before {
     content: "[+] ";
+    content: "[+] " / "";
 }
 
 .post-content > details[open] > summary::before {
     content: "[-] ";
+    content: "[-] " / "";
 }
 
 .post-content > details[open] > summary {
@@ -592,10 +607,12 @@ h2.page-header {
 
 .link-count::before {
     content: "[";
+    content: "[" / "";
 }
 
 .link-count::after {
     content: "]";
+    content: "]" / "";
 }
 
 /* language tab on code blocks */
