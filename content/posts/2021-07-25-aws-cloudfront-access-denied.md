@@ -2,7 +2,7 @@
 title = "Resolving AWS CloudFront Access Denied Errors"
 summary = "Resolving Access Denied Errors in a CloudFront Distribution that uses a Private S3 Bucket, Origin Access Identity, and Contains Multiple index.html Templates."
 date = "2021-07-25"
-lastmod = "2026-03-29T00:11:34-07:00"
+lastmod = "2026-11-30T23:34:26-08:00"
 categories = ["AWS"]
 +++
 
@@ -35,8 +35,12 @@ Or
 - Avoid having multiple index.html templates in the bucket, excluding the root index.html template, which could be a hurdle.
 
 
-I was surprised that this isn't documented in Amazon's own troubleshooting guide. I only learned about this issue through a [comment on a forum](https://forums.aws.amazon.com/thread.jspa?threadID=85849) (which has now been archived) that reads as follows:
+I was surprised that this isn't documented in Amazon's own troubleshooting guide. I only learned about this issue through a comment on a forum (which no longer exists) that reads as follows:
 
 > *"...CloudFront provides default root object support as well, but not for any subdirectories. You can solve this by using a custom origin instead. When CloudFront uses the S3 static website URL as the origin, you get the desired functionality."*
+
+{{< admonition type="info" title="2026-11-30 Update" >}}
+This is [documented now](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DefaultRootObject.html): *"If you define a default root object, an end-user request for a subdirectory of your distribution does not return the default root object."*
+{{< /admonition >}}
 
 This seems like a limitation of CloudFront. While this issue won't affect me too much, there are others who would not want their buckets to be publicly accessible. For security purposes, it's best if users are only able to access a site through the distribution and not directly from the bucket, especially since S3 static website hosting does not support HTTPS. Hopefully AWS fixes this flaw.
