@@ -1,5 +1,5 @@
 +++
-title = "Jensen Huang's Return Is a Disgrace to the Tech Industry" 
+title = "Jensen Huang's Return Is a Disgrace to the Tech Industry"
 aliases = ["/jensen-huang-being-reinstated-as-ceo-is-a-disgrace-to-the-tech-industry/"]
 summary = "Surely we can do better as an industry?"
 date = "2026-11-29"
@@ -7,10 +7,10 @@ lastmod = "2026-12-05T17:38:27-08:00"
 categories = ["Opinion", "AI"]
 ShowToc = false
 TocOpen = false
-featured = false
+featured = true
 +++
 
-So [Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) admitted to cheating on his wife with three people: [an alleged Chinese spy](https://nvidianews.nvidia.com/news/a-message-to-our-company), an [executive that works under him](https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html), and another [unknown NVIDIA employee](https://www.forbes.com/sites/alisondurkee/2026/11/12/jensen-huang-had-a-third-affair-with-another-nvidia-employee-report-says/). If Jensen cheated on his wife with someone outside of NVIDIA, that would be a private matter between him and his wife. However, sleeping with a subordinate has so many negative implications due to the power imbalance. The board of NVIDIA said [they would not be reinstating him](https://www.cnn.com/2026/11/17/tech/nvidia-earnings-jensen-huang-exit). Then a few days later [they reinstated him](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director). He suffered no real consequences for potentially compromising national security and violating workplace policy. What's even crazier is that there are many technology leaders very publicly showing their delight that Jensen is back as CEO. What the hell are we doing as an industry?
+So [Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) admitted to cheating on his wife with three people: [an alleged Chinese spy](https://nvidianews.nvidia.com/news/a-message-to-our-company), an [executive who works under him](https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html), and another [unknown NVIDIA employee](https://www.forbes.com/sites/alisondurkee/2026/11/12/jensen-huang-had-a-third-affair-with-another-nvidia-employee-report-says/). If Jensen cheated on his wife with someone outside of NVIDIA, that would be a private matter between him and his wife. However, sleeping with a subordinate has so many negative implications due to the power imbalance. The board of NVIDIA said [they would not be reinstating him](https://www.cnn.com/2026/11/17/tech/nvidia-earnings-jensen-huang-exit). Then a few days later [they reinstated him](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director). He suffered no real consequences for potentially compromising national security and violating workplace policy. What's even crazier is that there are many technology leaders very publicly showing their delight that Jensen is back as CEO. What the hell are we doing as an industry?
 
 <figure>
 <img src="/jensen-huang-reinstatement/amjad-masad.webp" alt="Replit founder Amjad Masad happy that Jensen Huang is CEO again." width="480" height="662" style="max-width: 100%; height: auto; aspect-ratio: 1088 / 1500;" decoding="async">
@@ -66,7 +66,7 @@ So [Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) admitted to cheati
 </figcaption>
 </figure>
 
-Jensen Huang should not have been reinstated as CEO. Even leaving out the security concerns, he violated basic workplace policy. The rest of us would be fired permanently if we slept with someone that reports to us. 
+Jensen Huang should not have been reinstated as CEO. Even leaving out the security concerns, he violated basic workplace policy. The rest of us would be fired permanently if we slept with someone who reports to us.
 
 Technology leaders should not be celebrating his reinstatement. What message does that send to the rest of us, and women in particular? That maintaining the stock is more important than security and basic workplace policy?
 
