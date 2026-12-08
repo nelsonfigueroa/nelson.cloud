@@ -31,4 +31,4 @@ I don't know what to make of this.
 
 ---
 
-Discussion on [Hacker News](https://news.ycombinator.com/item?id=47497679)
+Discussion on [Hacker News](https://news.ycombinator.com/item?id=47497679).

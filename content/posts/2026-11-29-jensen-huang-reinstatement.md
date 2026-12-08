@@ -88,3 +88,7 @@ I will end this post with the same thought I had [when replying to Amjad Masad's
 
 </figcaption>
 </figure>
+
+---
+
+Discussion on [Hacker News](https://news.ycombinator.com/item?id=50700582).
