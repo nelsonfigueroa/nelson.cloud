@@ -51,6 +51,11 @@
   </div>
   {{- end }}
 
+  <p class="post-actions">
+    <a href="mailto:nelson@nelson.cloud?subject={{ printf "Re: %s" .Title }}">Reply via email</a><br>
+    <a href="/index.xml">Subscribe via RSS</a>
+  </p>
+
   <footer class="post-footer">
     {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}
     <ul class="post-tags">

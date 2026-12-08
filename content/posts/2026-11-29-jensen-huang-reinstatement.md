@@ -72,7 +72,7 @@ Technology leaders should not be celebrating his reinstatement. What message doe
 
 Back in 2018 Intel CEO Brian Krzanich [resigned for less](https://www.nbcnews.com/tech/tech-news/intel-ceo-out-after-consensual-relationship-employee-n885311). He was not reinstated. Why don't the same rules apply to Jensen? Is it because the [president's investments](https://www.cnbc.com/2026/11/16/trump-nvidia-stock-trades-jensen-huang.html) are more important?
 
-I wonder how NVIDIA's female employees feel. I wonder how women across this entire industry feel as a whole. I do know how some women feel at least. Kelly Stonelake, a former Meta director who sued the company over sexual harassment, [wrote about this herself](https://overturned.substack.com/p/boys-club-before-country). If you want to inform yourself of how other women feel, check out [this /r/womenintech post](https://www.reddit.com/r/womenintech/comments/1y3ldnq/jensen_huang_reinstated_as_nvidias_ceo/).
+I wonder how NVIDIA's female employees feel. I wonder how women across this entire industry feel as a whole. I do know how some women feel at least. Kelly Stonelake, a former Meta director who sued the company over sexual harassment, wrote about this in her ["Boys' Club Before Country" article](https://overturned.substack.com/p/boys-club-before-country). If you want to inform yourself of how other women feel, check out [this /r/womenintech post](https://www.reddit.com/r/womenintech/comments/1y3ldnq/jensen_huang_reinstated_as_nvidias_ceo/).
 
 There are already rampant ["tech bro"](https://en.wikipedia.org/wiki/Tech_bro) allegations in the field and I'm sure they will only get worse.
 

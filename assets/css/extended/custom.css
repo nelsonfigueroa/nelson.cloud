@@ -290,11 +290,7 @@ h2.page-header {
     line-height: 1.5rem;
 }
 
-.reply-email {
-    margin-bottom: 1.5rem;
-}
-
-.reply-email a::before {
+.post-actions a::before {
     content: "➜ ";
     content: "➜ " / "";
 }
