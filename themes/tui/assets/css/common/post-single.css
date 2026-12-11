@@ -1,6 +1,8 @@
 .post-header {
     margin: 24px auto var(--content-gap) auto;
     text-transform: uppercase;
+    padding-bottom: var(--content-gap);
+    border-bottom: 1px solid var(--border);
 }
 
 .post-description {

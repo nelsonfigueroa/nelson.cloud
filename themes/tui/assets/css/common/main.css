@@ -78,7 +78,7 @@ pre:hover .copy-code,
 
 hr {
     margin: 0 0 1rem 0;
-    height: 2px;
-    background: var(--tertiary);
+    height: 1px;
+    background: var(--border);
     border: 0;
 }
