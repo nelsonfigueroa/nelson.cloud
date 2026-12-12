@@ -18,11 +18,6 @@
     background: var(--border);
 }
 
-/* for the windows 95 look in light mode */
-body:not(.dark) .footer::before {
-    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
-}
-
 .footer span {
     margin-inline-start: 1px;
     margin-inline-end: 1px;

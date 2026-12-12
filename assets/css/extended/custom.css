@@ -260,12 +260,6 @@ a:focus-visible {
     border-bottom: 1px solid var(--border);
 }
 
-/* on light mode, add extra line for the Win 95 look */
-body:not(.dark) .post-entry:not(:last-child),
-body:not(.dark) .related-posts li:not(:last-child) {
-    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
-}
-
 .page-header {
     margin: 24px auto var(--content-gap) auto;
 }
