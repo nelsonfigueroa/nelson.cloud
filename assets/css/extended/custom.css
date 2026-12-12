@@ -275,6 +275,7 @@ h2.page-header {
 }
 
 .page-header::after,
+.post-header::after,
 .related-posts-header::after,
 .comments-header::after {
     content: "---";
