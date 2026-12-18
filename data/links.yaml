@@ -162,6 +162,8 @@ categories:
         title: "Software engineers don't get to be Luddites about AI"
       - url: "https://hrih.si/articles/the-compiler-was-supposed-to-end-programming/"
         title: "The compiler was supposed to end programming too"
+      - url: "https://tropes.fyi/tropes-md"
+        title: "tropes.md"
 
   - name: "On Writing and Blogging"
     links:
