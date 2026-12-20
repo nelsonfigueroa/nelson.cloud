@@ -440,6 +440,8 @@ categories:
         title: "HTTP Cats"
       - url: "https://fred.stlouisfed.org/series/W270RE1A156NBEA"
         title: "Shares of gross domestic income: Compensation of employees, paid: Wage and salary accruals: Disbursements: to persons"
+      - url: "https://enshittification.peng.ly/"
+        title: "The Enshittification Index"
 
   - name: "Other Sites That Share Links"
     links:
