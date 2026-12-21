@@ -105,6 +105,8 @@ categories:
         title: "Small Programming Tricks"
       - url: "https://codeandcake.dev/posts/2026-10-22-docker-is-weird"
         title: "Docker is weird"
+      - url: "https://marinaaisa.com/blog/view-transitions/"
+        title: "The little detail that makes your website feel like an app"
 
   - name: "Artificial Intelligence"
     links:
