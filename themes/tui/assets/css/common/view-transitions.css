@@ -1,0 +1,25 @@
+/* terminal redraw effect when clicking through the site */
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+        navigation: auto;
+    }
+
+    ::view-transition-group(root),
+    ::view-transition-old(root) {
+        animation: none;
+    }
+
+    ::view-transition-new(root) {
+        animation: terminal-print 150ms steps(5, jump-start);
+    }
+}
+
+@keyframes terminal-print {
+    from {
+        clip-path: inset(0 0 100% 0);
+    }
+
+    to {
+        clip-path: inset(0);
+    }
+}
