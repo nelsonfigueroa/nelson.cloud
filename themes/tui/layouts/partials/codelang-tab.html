@@ -13,8 +13,6 @@
     {{- $lines = $lines | append $l -}}
   {{- end -}}
   {{- $h = delimit $lines `<span class="line">` -}}
-{{- else if in (slice "ruby" "rb" "erb") $lang -}}
-  {{- $h = replaceRE `<span class="mi">(\d[\d_]*)</span><span class="o">\.</span><span class="mi">(\d[\d_]*)</span>` `<span class="mf">${1}.${2}</span>` $h -}}
 {{- else if in (slice "javascript" "js" "typescript" "ts" "jsx" "tsx") $lang -}}
   {{- $h = replaceRE `(<span class="kd">function</span>\s+)<span class="nx">` `${1}<span class="nf">` $h -}}
 {{- else if in (slice "python" "py" "python3") $lang -}}
