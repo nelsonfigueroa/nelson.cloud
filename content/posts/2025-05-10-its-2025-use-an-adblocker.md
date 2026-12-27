@@ -14,12 +14,10 @@ If you're one of those people who don't have an ad blocker, here are some links 
 
 ## Browser Extensions to Block Ads
 
-The best and arguably only ad blocker you'll need for your browser is [uBlock Origin](https://github.com/gorhill/uBlock). It has worked consistently for me on Firefox and Chrome for many, many years.
+The best and arguably only ad blocker you'll need for your browser is [uBlock Origin](https://github.com/gorhill/uBlock). It has worked consistently for me on Firefox for many, many years. Unfortunately, Google has removed support for uBlock Origin on the latest versions of Chrome due to [Manifest V3](https://arstechnica.com/gadgets/2024/08/chromes-manifest-v3-and-its-changes-for-ad-blocking-are-coming-real-soon/). I personally do not recommend Chrome if you want to avoid ads on the web.
 
-Here are some convenient links to get uBlock Origin:
+Here is a link to get uBlock Origin for Firefox:
 - [Get the uBlock Origin Firefox extension](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)
-- [Get the uBlock Origin Chrome extension](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)
-- [Get the uBlock Origin Microsoft Edge extension](https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak) (if you use Edge for some reason)
 
 ## For Safari Users
 
